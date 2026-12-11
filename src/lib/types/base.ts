@@ -107,6 +107,7 @@ export enum UserRole {
     ReportViewer = 'ReportViewer',
     CommunityReviewer = 'CommunityReviewer',
     Reviewer = 'Reviewer',
+    AssistantPublisher = 'AssistantPublisher',
 }
 
 export interface User extends BasicUser {

@@ -1305,7 +1305,9 @@
         header="Choose a Reviewer"
     >
         <UserSelector
-            users={data.users?.filter((u: User) => u.role === UserRole.Publisher) ?? []}
+            users={data.users?.filter(
+                (u: User) => u.role === UserRole.Publisher || u.role === UserRole.AssistantPublisher
+            ) ?? []}
             hideUser={resourceContent?.assignedUser}
             defaultLabel="Select User"
             bind:selectedUserId={assignToUserId}

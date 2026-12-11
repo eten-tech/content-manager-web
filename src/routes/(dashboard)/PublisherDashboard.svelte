@@ -786,7 +786,7 @@
     header="Choose a publisher"
 >
     <UserSelector
-        users={data.users?.filter((u) => u.role === UserRole.Publisher) ?? []}
+        users={data.users?.filter((u) => u.role === UserRole.Publisher || u.role === UserRole.AssistantPublisher) ?? []}
         defaultLabel="Select User"
         bind:selectedUserId={assignToUserId}
     />
