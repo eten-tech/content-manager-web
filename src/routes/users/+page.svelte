@@ -154,7 +154,7 @@
                             <td class="px-5">{user.company.name}</td>
                             <td class="px-5">{user.isEmailVerified ? 'Verified' : 'Invited'}</td>
                             <td class="text-primary px-5">
-                                {#if user.role !== UserRole.Publisher && user.role !== UserRole.Admin && !$userIsEqual(user.id)}
+                                {#if user.role !== UserRole.Publisher && user.role !== UserRole.AssistantPublisher && user.role !== UserRole.Admin && !$userIsEqual(user.id)}
                                     <button
                                         data-app-insights-event-name="disable-user-button-click"
                                         class="btn btn-circle btn-link btn-xs"
